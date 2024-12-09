@@ -1,0 +1,16 @@
+## 스크럼 프로세스
+- [스크럼 개요](https://github.com/FRONTENDBOOTCAMP-12th/six-MarketCalry/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4#1-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B0%9C%EC%9A%94)
+- [스크럼 이벤트](https://github.com/FRONTENDBOOTCAMP-12th/six-MarketCalry/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4#2-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EC%9D%B4%EB%B2%A4%ED%8A%B8)
+- [문서화 및 기록](https://github.com/FRONTENDBOOTCAMP-12th/six-MarketCalry/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4#3-%EB%AC%B8%EC%84%9C%ED%99%94-%EB%B0%8F-%EA%B8%B0%EB%A1%9D)
+
+## 회의 기록
+- [일일 스탠드업 기록](https://github.com/FRONTENDBOOTCAMP-12th/six-MarketCalry/wiki/%EC%9D%BC%EC%9D%BC-%EC%8A%A4%ED%83%A0%EB%93%9C%EC%97%85-%EA%B8%B0%EB%A1%9D)
+- [스프린트 계획](링크)
+- [스프린트 리뷰 기록](https://github.com/FRONTENDBOOTCAMP-12th/six-MarketCalry/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0-%EA%B8%B0%EB%A1%9D)
+- [스프린트 회고록](https://github.com/FRONTENDBOOTCAMP-12th/six-MarketCalry/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+
+## 팀 규칙 및 가이드라인
+- [코드 컨벤션](https://www.notion.so/Coding-Convention-1527bad5263f800faef2d23f42966d0d)
+
+## 기타
+- [스크럼 가이드](https://wholesale-snipe-50a.notion.site/d8949542b52e4a67a0b6f8cb95a3df5e)
