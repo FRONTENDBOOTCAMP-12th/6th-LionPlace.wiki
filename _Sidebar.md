@@ -10,7 +10,7 @@
 - [스프린트 회고록](https://github.com/FRONTENDBOOTCAMP-12th/six-MarketCalry/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
 ## 팀 규칙 및 가이드라인
-- [이미지 네이밍 가이드](https://docs.google.com/spreadsheets/d/1OM41qJIUUfxthQTzcifj33kuGOw68l8j9xwJMJ6-p1Y/edit?gid=2132658767#gid=2132658767)
+- [이미지 네이밍 가이드](https://docs.google.com/spreadsheets/d/1pu4vhrcU6Fyt50NJXmBFZ-moLQ6THv-xpMjFD9g-Rds/edit?gid=0#gid=0)
 - [네이밍 컨벤션](https://github.com/tipjs/javascript-style-guide?tab=readme-ov-file#%EB%AA%85%EB%AA%85%EA%B7%9C%EC%B9%99naming-conventions)
 - [코딩 컨벤션](https://github.com/tipjs/javascript-style-guide?tab=readme-ov-file#%EB%AA%A9%EC%B0%A8)
 
