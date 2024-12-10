@@ -11,6 +11,8 @@
 
 ## 팀 규칙 및 가이드라인
 - [이미지 네이밍 가이드](https://docs.google.com/spreadsheets/d/1OM41qJIUUfxthQTzcifj33kuGOw68l8j9xwJMJ6-p1Y/edit?gid=2132658767#gid=2132658767)
+- [네이밍 컨벤션](https://github.com/tipjs/javascript-style-guide?tab=readme-ov-file#%EB%AA%85%EB%AA%85%EA%B7%9C%EC%B9%99naming-conventions)
+- [코딩 컨벤션](https://github.com/tipjs/javascript-style-guide?tab=readme-ov-file#%EB%AA%A9%EC%B0%A8)
 
 ## 기타
 - [스크럼 가이드](https://wholesale-snipe-50a.notion.site/d8949542b52e4a67a0b6f8cb95a3df5e)
