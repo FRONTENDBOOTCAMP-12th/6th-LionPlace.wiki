@@ -17,3 +17,4 @@
 
 ## 기타
 - [스크럼 가이드](https://wholesale-snipe-50a.notion.site/d8949542b52e4a67a0b6f8cb95a3df5e)
+- [기능 분석 스프레드시트](https://docs.google.com/spreadsheets/d/1sbrwoj86OR12PXSllnP9ZG7FGQUDsjlLIOrWtJmCwZA/edit?usp=sharing)
