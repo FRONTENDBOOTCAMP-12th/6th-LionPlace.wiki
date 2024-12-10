@@ -10,7 +10,7 @@
 - [스프린트 회고록](https://github.com/FRONTENDBOOTCAMP-12th/six-MarketCalry/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
 ## 팀 규칙 및 가이드라인
-- [코드 컨벤션](https://www.notion.so/Coding-Convention-1527bad5263f800faef2d23f42966d0d)
+- [이미지 네이밍 가이드](https://docs.google.com/spreadsheets/d/1OM41qJIUUfxthQTzcifj33kuGOw68l8j9xwJMJ6-p1Y/edit?gid=2132658767#gid=2132658767)
 
 ## 기타
 - [스크럼 가이드](https://wholesale-snipe-50a.notion.site/d8949542b52e4a67a0b6f8cb95a3df5e)
