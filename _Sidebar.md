@@ -13,6 +13,7 @@
 - [이미지 네이밍 가이드](https://docs.google.com/spreadsheets/d/1pu4vhrcU6Fyt50NJXmBFZ-moLQ6THv-xpMjFD9g-Rds/edit?gid=0#gid=0)
 - [네이밍 컨벤션](https://github.com/tipjs/javascript-style-guide?tab=readme-ov-file#%EB%AA%85%EB%AA%85%EA%B7%9C%EC%B9%99naming-conventions)
 - [코딩 컨벤션](https://github.com/tipjs/javascript-style-guide?tab=readme-ov-file#%EB%AA%A9%EC%B0%A8)
+- [BEM 가이드](https://animated-suede-dd7.notion.site/BEM-Class-Naming-1527bad5263f80aa8e85e6c2147df5d8)
 
 ## 기타
 - [스크럼 가이드](https://wholesale-snipe-50a.notion.site/d8949542b52e4a67a0b6f8cb95a3df5e)
