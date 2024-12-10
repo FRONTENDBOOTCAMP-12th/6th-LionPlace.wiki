@@ -14,6 +14,7 @@
 - [네이밍 컨벤션](https://github.com/tipjs/javascript-style-guide?tab=readme-ov-file#%EB%AA%85%EB%AA%85%EA%B7%9C%EC%B9%99naming-conventions)
 - [코딩 컨벤션](https://github.com/tipjs/javascript-style-guide?tab=readme-ov-file#%EB%AA%A9%EC%B0%A8)
 - [BEM 네이밍 가이드](https://www.notion.so/BEM-Class-Naming-1527bad5263f80aa8e85e6c2147df5d8)
+- [커밋 컨벤션](https://wholesale-snipe-50a.notion.site/bc048af958aa4b7788a4a2253d659d58)
 
 ## 기타
 - [스크럼 가이드](https://wholesale-snipe-50a.notion.site/d8949542b52e4a67a0b6f8cb95a3df5e)
