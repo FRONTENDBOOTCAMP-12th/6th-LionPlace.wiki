@@ -1,5 +1,5 @@
 # Vanilla Project
-6조 MarketCalry
+6조 LionPlace
 
 ## 팀 멤버
 - 신은비
