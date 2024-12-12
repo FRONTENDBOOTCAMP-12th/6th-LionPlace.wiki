@@ -4,7 +4,7 @@
 - [문서화 및 기록](https://github.com/FRONTENDBOOTCAMP-12th/six-MarketCalry/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4#3-%EB%AC%B8%EC%84%9C%ED%99%94-%EB%B0%8F-%EA%B8%B0%EB%A1%9D)
 
 ## 회의 기록
-- [일일 스탠드업 기록](https://github.com/FRONTENDBOOTCAMP-12th/six-MarketCalry/wiki/%EC%9D%BC%EC%9D%BC-%EC%8A%A4%ED%83%A0%EB%93%9C%EC%97%85-%EA%B8%B0%EB%A1%9D)
+- [데일리 스크럼 기록](https://github.com/FRONTENDBOOTCAMP-12th/six-MarketCalry/wiki/%EC%9D%BC%EC%9D%BC-%EC%8A%A4%ED%83%A0%EB%93%9C%EC%97%85-%EA%B8%B0%EB%A1%9D)
 - [스프린트 계획](https://github.com/FRONTENDBOOTCAMP-12th/6th-LionPlace/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - [스프린트 리뷰 기록](https://github.com/FRONTENDBOOTCAMP-12th/six-MarketCalry/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0-%EA%B8%B0%EB%A1%9D)
 - [스프린트 회고록](https://github.com/FRONTENDBOOTCAMP-12th/six-MarketCalry/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
