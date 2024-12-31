@@ -1,15 +1,21 @@
 # Vanilla Project
-6조 LionPlace
 
-## 팀 멤버
-| 이름 | 역할 |
-|:---|:---|
-| 신은비 | 저장, 피드 |
-| 오지영 | 지도, 리뷰 |
-| 이우빈 | 예약, 주문, 이벤트 |
-| 이형주 | 회원관리 |
+## 6조 사자육성🦁의 LionPlace 프로젝트 wiki에 오신 걸 환영합니다!
 
-## 데일리 스크럼
+프론트엔드 스쿨 12기 바닐라 프로젝트 진행 과정을 기록하는 공간입니다
+
+<br />
+
+## 🧑🏻‍💻팀원 소개
+
+| [신은비(bzzzang)](https://github.com/Bzzzang) | [오지영(dev-jiyoung-oh)](https://github.com/dev-jiyoung-oh) | [이우빈(dnqls9875)](https://github.com/dnqls9875) | [이형주(dlgudwn94)](https://github.com/dlgudwn94) |
+|:--------------:|:-----------------:|:----------------:|:------------------:|
+| ![신은비](https://avatars.githubusercontent.com/u/182234935?s=400&u=ddff27ed4941b8067c5ad913d8effa7e4233e47d&v=4) | ![오지영](https://avatars.githubusercontent.com/u/63843905?v=4) | ![이우빈](https://avatars.githubusercontent.com/u/125638564?v=4) | ![이형주](https://avatars.githubusercontent.com/u/26472155?v=4) |
+| 저장, 피드, 팔로잉 | 지도, 리뷰 | 예약, 주문, 이벤트 | 로그인, 회원관리 |
+
+<br />
+
+## 📝데일리 스크럼
 ### 2024년 12월
 
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
