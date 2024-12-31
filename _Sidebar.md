@@ -23,7 +23,7 @@
 <details>
   <summary>주간 스프린트 회의</summary>
   <ul>
-    <li><a href="https://github.com/FRONTENDBOOTCAMP-12th/six-MarketCalry/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0-%EA%B8%B0%EB%A1%9D">Week1</a></li>
+    <li><a href="https://github.com/FRONTENDBOOTCAMP-12th/6th-LionPlace/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-1%EC%A3%BC%EC%B0%A8">Week1</a></li>
     <li>Week2</li>
     <li>Week3</li>
   </ul>
