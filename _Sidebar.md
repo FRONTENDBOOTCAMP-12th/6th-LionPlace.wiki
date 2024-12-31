@@ -13,7 +13,7 @@
     <li><a href="https://github.com/FRONTENDBOOTCAMP-12th/6th-LionPlace/wiki/12%EC%9B%94-18%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC">12월 18일 수요일</li>
 <li><a href="https://github.com/FRONTENDBOOTCAMP-12th/6th-LionPlace/wiki/12%EC%9B%94-19%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC">12월 19일 목요일</li>
 <li><a href="https://github.com/FRONTENDBOOTCAMP-12th/6th-LionPlace/wiki/12%EC%9B%94-20%EC%9D%BC-%EA%B8%88%EC%9A%94%EC%9D%BC">12월 20일 금요일</li>
-<li><a href="https://github.com/FRONTENDBOOTCAMP-12th/6th-LionPlace/wiki/12%EC%9B%94-19%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC">12월 일 요일</li>
+<li><a href="https://github.com/FRONTENDBOOTCAMP-12th/6th-LionPlace/wiki/12%EC%9B%94-26%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC">12월 26일 목요일</li>
 <li><a href="https://github.com/FRONTENDBOOTCAMP-12th/6th-LionPlace/wiki/12%EC%9B%94-19%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC">12월 일 요일</li>
 https://github.com/FRONTENDBOOTCAMP-12th/6th-LionPlace/wiki/12%EC%9B%94-20%EC%9D%BC-%EA%B8%88%EC%9A%94%EC%9D%BC
   </ul>
