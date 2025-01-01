@@ -11,7 +11,7 @@
 | [신은비(bzzzang)](https://github.com/Bzzzang) | [오지영(dev-jiyoung-oh)](https://github.com/dev-jiyoung-oh) | [이우빈(dnqls9875)](https://github.com/dnqls9875) | [이형주(dlgudwn94)](https://github.com/dlgudwn94) |
 |:--------------:|:-----------------:|:----------------:|:------------------:|
 | ![신은비](https://avatars.githubusercontent.com/u/182234935?s=400&u=ddff27ed4941b8067c5ad913d8effa7e4233e47d&v=4) | ![오지영](https://avatars.githubusercontent.com/u/63843905?v=4) | ![이우빈](https://avatars.githubusercontent.com/u/125638564?v=4) | ![이형주](https://avatars.githubusercontent.com/u/26472155?v=4) |
-| 저장, 피드, 팔로잉 | 지도, 리뷰 | 예약, 주문, 이벤트 | 로그인, 회원관리 |
+| 저장, 피드, 팔로잉 | 지도, 리뷰 | 예약, 주문, 쿠폰함 | 로그인, 회원관리 |
 
 <br />
 
