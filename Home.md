@@ -30,4 +30,4 @@
 
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-|    |    |    | 1 | 2 | 3 | 4 |
+|    |    |    | 1 | [2](https://github.com/FRONTENDBOOTCAMP-12th/6th-LionPlace/wiki/1%EC%9B%94-2%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC) | 3 | 4 |
